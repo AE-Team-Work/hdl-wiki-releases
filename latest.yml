@@ -1,7 +1,7 @@
-version: 0.0.10
+version: 0.0.13
 files:
-  - url: HDL_Wiki_Setup_v0.0.10.exe
-    sha512: JmW7cOrDaxZ6xvWvkaZDjxvEMC6tbZWTNQxhyaG6hwYBl+ZHK4jAGe5lz5WncAWMA2mw+y4iIsjA0Eyl7deUVA==
-path: HDL_Wiki_Setup_v0.0.10.exe
-sha512: JmW7cOrDaxZ6xvWvkaZDjxvEMC6tbZWTNQxhyaG6hwYBl+ZHK4jAGe5lz5WncAWMA2mw+y4iIsjA0Eyl7deUVA==
-releaseDate: '2026-11-11T02:04:51.587Z'
+  - url: HDL_Wiki_Setup_v0.0.13.exe
+    sha512: q0BMwjkAyVFfhH6MqcnwtGhrHjsosiA/9aB3KlQdUCGOaTTmNnXzqWbDdRgmMkcJrLzKVaMkMTSsju3CRqIK3Q==
+path: HDL_Wiki_Setup_v0.0.13.exe
+sha512: q0BMwjkAyVFfhH6MqcnwtGhrHjsosiA/9aB3KlQdUCGOaTTmNnXzqWbDdRgmMkcJrLzKVaMkMTSsju3CRqIK3Q==
+releaseDate: '2026-12-29T08:06:43.994Z'
